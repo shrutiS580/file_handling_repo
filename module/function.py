@@ -14,8 +14,8 @@
 # result=filter(even,num)
 # print(list(result))
 # Q1. Use map() to multiply every element of a list by 5.
-from functools import reduce
-num=[10,20,30,40,50,60,70,80,90,100,3]
+# from functools import reduce
+# num=[10,20,30,40,50,60,70,80,90,100,3]
 # def mul(n):
 #     return n*5
 # result=map(mul,num)
@@ -30,6 +30,8 @@ num=[10,20,30,40,50,60,70,80,90,100,3]
 # - Use filter() to extract odd numbers.
 # - Use map() to calculate their cubes.
 # - Use reduce() to calculate the sum of cubes.
+from functools import reduce
+num=[10,20,30,40,50,60,70,80,90,100,3]
 def odd(n):
     return n%2!=0
 def cube(n):
