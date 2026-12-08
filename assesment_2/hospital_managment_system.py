@@ -176,4 +176,4 @@ asyncio.run(main())
 # print("=============================================================")
 
 # p2 = Patient(patient_id, patient_name, age, disease)
-# p2.display()
+# p2.displa
